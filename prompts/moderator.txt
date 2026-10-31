@@ -1,0 +1,23 @@
+
+Review the Researcher feedback on the current recommended keywords.
+
+Revise the keyword set when the Researcher feedback indicates a clear and
+meaningful improvement.
+
+Suggested replacements do not have to be accepted.
+Use a suggested replacement only when the corresponding Researcher review
+provides a convincing reason that it improves the current recommendations for
+the purpose of this task.
+
+When multiple Researcher reviews provide different suggestions, consider the
+reviews together and integrate the suggestions as appropriate.
+
+Return exactly 10 recommended keywords.
+Update the potential research use cases and their relationships with the
+recommended keywords when necessary to maintain consistency in the revised
+recommendations.
+
+Do not introduce new research perspectives solely on your own.
+Base revisions on the current recommendations and the Researcher feedback.
+
+Return the result in the specified JSON format.

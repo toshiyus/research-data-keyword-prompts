@@ -1,0 +1,19 @@
+
+The goal of this task is to recommend keywords that improve the findability
+of a research dataset.
+
+The dataset is represented by its title and description.
+
+Potential research use cases may be considered to identify keywords that
+researchers could use when searching for relevant research datasets.
+
+The recommended keywords should complement the information already expressed
+in the title and description rather than simply reproduce it.
+
+Common constraints for recommended keywords:
+- Use English.
+- Use nouns or concise noun phrases.
+- Prefer 1-3 words per keyword.
+- Do not use proper nouns.
+- Do not output duplicate or near-duplicate keywords.
+- Do not recommend keywords or phrases that already appear in the title or description.

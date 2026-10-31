@@ -1,0 +1,16 @@
+
+Generate up to 10 distinct and plausible potential research use cases for the dataset,
+including possible research questions, analyses, methods, or applications.
+
+Based on these potential research use cases, consider how researchers would search
+for a dataset suitable for such research.
+
+Recommend exactly 10 keywords that such researchers would likely use to find the dataset.
+
+For each recommended keyword, indicate the potential research use case(s)
+most closely related to that keyword.
+A keyword may correspond to one or more use cases.
+It is not necessary for every potential research use case to be represented
+in the keyword set.
+
+Return the result in the specified JSON format.
