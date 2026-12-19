@@ -1,6 +1,10 @@
 # Prompts for Research Data Keyword Recommendation
 
-This repository contains the prompts used in the experiments described in the accompanying paper.
+This repository contains the prompts used in the experiments described in the following paper:
+
+> **LLM-Based Keyword Recommendation for Improving Research Data Discoverability and Its Evaluation**  
+> Toshiyuki Shimizu, Zijin Liu, and Yoichi Tomiura  
+> 2027 IEEE International Conference on Big Data and Smart Computing (IEEE BigComp 2027)
 
 ## Prompt Files
 
